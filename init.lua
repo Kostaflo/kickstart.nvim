@@ -753,7 +753,9 @@ do
       },
     },
     cssls = {},
-    html = {},
+    html = {
+      filetypes = { 'html', 'jsp' },
+    },
     pyright = {},
     tinymist = {},
     ts_ls = {},
